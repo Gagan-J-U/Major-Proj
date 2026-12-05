@@ -1,0 +1,51 @@
+raw_dataset_path: ../data/raw/fluencybank_timestamped
+media_dataset_path: ../Voices-AWS/interview
+exclude_recording_ids:
+  - 24fa
+processed_dataset_path: data/processed
+target_sampling_rate: 16000
+normalization:
+  enabled: true
+  peak: 0.95
+annotation_mappings:
+  positive: [rp]
+  ambiguous: [pw, rv]
+  non_target: [fp]
+event_grouping:
+  repetition:
+    max_gap_seconds: 0.10
+frame_interval: 0.02
+frame_label_policy: minimum_overlap
+minimum_overlap_seconds: 0.01
+unknown_label: -1
+positive_label: 1
+negative_label: 0
+split_ratios:
+  train: 0.70
+  validation: 0.15
+  test: 0.15
+random_seed: 42
+report_output_dir: reports
+
+phase2:
+  encoders:
+    wavlm: microsoft/wavlm-base
+    wav2vec2: facebook/wav2vec2-base
+    whisper: openai/whisper-small
+  device: cpu
+  storage_dtype: float16
+  batch_size: 16
+  epochs: 30
+  early_stopping_patience: 5
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  gradient_clip_norm: 1.0
+  seed: 42
+  chunk_seconds: 30.0
+  chunk_overlap_seconds: 0.5
+  bilstm:
+    input_dim: 768
+    hidden_dim: 128
+    num_layers: 2
+    bidirectional: true
+    dropout: 0.3

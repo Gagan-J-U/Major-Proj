@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "passed": [
+    "duplicate audio identifiers",
+    "speaker split consistency"
+  ],
+  "warnings": [
+    "one or more segment or annotation ends exceeded source duration and were clipped"
+  ],
+  "failures": []
+}

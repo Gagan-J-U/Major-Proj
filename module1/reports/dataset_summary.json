@@ -1,0 +1,67 @@
+{
+  "annotated_repetition_events": {
+    "count": 2706,
+    "max_seconds": 5.88,
+    "mean_seconds": 0.4533702882483371,
+    "median_seconds": 0.33,
+    "min_seconds": 0.01
+  },
+  "boundary_adjustment_count": 4,
+  "excluded_annotation_segment_count": 93,
+  "excluded_recording_ids": [
+    "24fa"
+  ],
+  "generated_figures": [
+    "/home/gagan/dev/major_proj/module1/reports/figures/event_duration_histogram.png",
+    "/home/gagan/dev/major_proj/module1/reports/figures/audio_duration_distribution.png",
+    "/home/gagan/dev/major_proj/module1/reports/figures/split_segment_counts.png",
+    "/home/gagan/dev/major_proj/module1/reports/figures/labelled_duration_distribution.png",
+    "/home/gagan/dev/major_proj/module1/reports/figures/speaker_event_distribution.png",
+    "/home/gagan/dev/major_proj/module1/reports/figures/waveform_ground_truth_24fb_000.png"
+  ],
+  "input_annotation_segment_count": 3430,
+  "matched_source_recording_count": 36,
+  "maximum_source_end_overrun_seconds": 0.01,
+  "missing_or_failed_audio_count": 0,
+  "missing_source_recording_ids": [],
+  "negative_duration_seconds": 11661.89,
+  "positive_duration_seconds": 1226.4299999999998,
+  "prepared_audio_count": 3337,
+  "prepared_audio_duration_seconds": 18666.7599375,
+  "recording_count": 36,
+  "segment_count": 3337,
+  "segments_with_target_events": 1309,
+  "segments_without_target_events": 2028,
+  "source_boundary_truncated_segment_count": 1,
+  "source_boundary_truncated_word_count": 1,
+  "speaker_count": 36,
+  "split_statistics": {
+    "test": {
+      "annotated_repetition_events": 560,
+      "prepared_audio_duration_seconds": 2588.6899375000003,
+      "recordings": 6,
+      "segments": 591,
+      "speakers": 6
+    },
+    "train": {
+      "annotated_repetition_events": 1838,
+      "prepared_audio_duration_seconds": 13262.880000000001,
+      "recordings": 25,
+      "segments": 2269,
+      "speakers": 25
+    },
+    "validation": {
+      "annotated_repetition_events": 308,
+      "prepared_audio_duration_seconds": 2815.1900000000005,
+      "recordings": 5,
+      "segments": 477,
+      "speakers": 5
+    }
+  },
+  "status": "complete",
+  "transcript_match_count": 3420,
+  "transcript_unchecked_count": 10,
+  "unknown_duration_seconds": 6471.4699375,
+  "unknown_region_count": 23062,
+  "verified_alignment_count": 3337
+}

@@ -1,0 +1,17 @@
+numpy
+pandas
+librosa
+soundfile
+scipy
+matplotlib
+scikit-learn
+PyYAML
+pyarrow
+pytest
+jupyter
+tqdm
+imageio-ffmpeg
+torch>=2.4
+transformers>=4.46,<5
+safetensors
+huggingface_hub
